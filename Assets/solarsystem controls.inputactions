@@ -1,0 +1,74 @@
+{
+    "version": 1,
+    "name": "solarsystem controls",
+    "maps": [
+        {
+            "name": "gameplay",
+            "id": "88d44778-fd62-490b-896f-e98747886a24",
+            "actions": [
+                {
+                    "name": "click",
+                    "type": "Button",
+                    "id": "cff7021a-15bc-4463-9e1a-31857928733f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "a787d2f6-1cce-41de-87cf-5472c17cf4a8",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9577f8eb-66ce-4ae4-8bfd-5baca275c2c9",
+                    "path": "<Touchscreen>/Press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "pointerposition",
+            "id": "6de42107-f189-49db-a992-aad3ef480053",
+            "actions": [
+                {
+                    "name": "value",
+                    "type": "Value",
+                    "id": "66eca1b7-2a40-41f9-96bc-ac3efc17abea",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "3fdfa42b-bd4d-4283-9ba0-8eeceb64beb0",
+                    "path": "<Pointer>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "value",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
